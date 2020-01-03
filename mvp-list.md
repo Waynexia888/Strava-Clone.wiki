@@ -12,6 +12,6 @@ Here are some features list below:
 6. Workout Stats/Totals
 7. Payment Features
   * ...
-7. Bonus: Friends
+8. Bonus: Friends
 8. Bonus: Workout Comments
 9. Bonus: Social Feed
