@@ -1,4 +1,4 @@
-XXX is a Strava clone, which is a social fitness network, that is primarily used to track cycling and running exercises. Strava offers a free service with no advertising in its mobile application, and a monthly subscription plan called Strava Summit (formerly Strava Premium).
+XXX is a Strava clone, which is a social fitness network, that is primarily used to track cycling and running exercises. XXX offers a free service with no advertising in its mobile application, and a monthly subscription plan called XXX Vip.
 Here are some features list below:
 
 1. Hosting on Heroku
