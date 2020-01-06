@@ -30,3 +30,5 @@
 * /profile/friends
     * FriendsIndex
        * FriendsIndexItem
+
+## ...more frontend routes will update later...
