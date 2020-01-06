@@ -1,6 +1,6 @@
 ### [Strava Clone Live](https://www.google.com)
 
-* [MVP list](https://www.google.com)
+* [MVP list](https://github.com/Waynexia888/Strava-Clone/wiki/mvp-list)
 * [Schema](https://www.google.com)
 * [Sample State](https://www.google.com)
 * [Frontend routes and components](https://www.google.com)
