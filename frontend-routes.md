@@ -3,7 +3,7 @@
       * NavBar
       * Main Component
       * Footer
-The following routes, defined in App, will render components between NavBar and Footer.
+* The following routes, defined in App, will render components between NavBar and Footer.
 
 * / 
    * dashboard
