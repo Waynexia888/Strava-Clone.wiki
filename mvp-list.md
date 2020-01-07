@@ -1,4 +1,4 @@
-XXX is a Strava clone, which is a social fitness network, that is primarily used to track cycling and running exercises. XXX offers a free service with no advertising in its mobile application, and a monthly subscription plan called XXX Vip.
+Running Man is a Strava clone, which is a social fitness network, that is primarily used to track cycling and running exercises. Running Man offers a free service with no advertising in its mobile application, and a monthly subscription plan called Running Man Vip.
 Here are some features list below:
 
 1. User Authentication (01/06/2020 - 01/08/2020, 2 days)
