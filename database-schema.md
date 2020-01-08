@@ -2,7 +2,7 @@
 
 # Users
 
-| Column name    | Data Type     | Details                   |
+| column name    | data Type     | details                   |
 | -------------  |:-------------:| --------:                 |
 | id             | integer       | not null, primary key     |
 | username       | string        | not null, indexed, unique |
@@ -18,7 +18,7 @@
 
 # routes
 
-| Column name    | Data Type     | Details                        |
+| column name    | data Type     | details                        |
 | -------------  |:-------------:| ------------------------------:|
 | id             | integer       | not null, primary key          |
 | name           | string        | not null, indexed, unique      |
@@ -36,7 +36,7 @@
 
 # workouts
 
-| Column name    | Data Type     | Details                        |
+| column name    | data Type     | details                        |
 | -------------  |:-------------:| ------------------------------:|
 | id             | integer       | not null, primary key          |
 | date           | date          | not null, indexed              |
