@@ -80,6 +80,6 @@
          login: ["Incorrect username or password"]
        },
        session: {
-        session: { currentUserId: 1}
+        sessionForm: { currentUserId: 1}
        }
      }
