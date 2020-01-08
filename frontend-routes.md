@@ -1,34 +1,34 @@
 * Root
    * App
-      * NavBar
-      * Main Component
-      * Footer
+     * NavBar
+     * Main Component
+     * Footer
 ### The following routes, defined in App, will render components between NavBar and Footer.
 
 * / 
-   * dashboard
+  * dashboard
 * /login
-   * SessionForm
+  * SessionForm
 * /signup
-    * SessionForm
+   * SessionForm
 * /routes
-    * RoutesIndex
-        * RoutesIndexItem
+   * RoutesIndex
+       * RoutesIndexItem
 * /routes/new
-    * RoutesForm
+   * RoutesForm
 * /routes/edit
-    * RoutesForm
+   * RoutesForm
 * /workouts
-    * WorkoutIndex
-        * WorkoutIndexItem
+   * WorkoutIndex
+       * WorkoutIndexItem
 * /workouts/new
-    * WorkoutForm
+   * WorkoutForm
 * /workouts/edit
-    * WorkoutForm
+   * WorkoutForm
 * /profile
-    * ProfileComponent
+   * ProfileComponent
 * /profile/friends
-    * FriendsIndex
-       * FriendsIndexItem
+   * FriendsIndex
+      * FriendsIndexItem
 
 ## ...more frontend routes will update later...
