@@ -1,99 +1,43 @@
-   {
-  entities: {
-      users: {
-        1: {
-          id: 1,
-          username: "user1",
-        }
-        2: {
-          id: 2,
-          username: "user2",
-        }
-      },
-      routes: {
-        1: {
-          id: 1,
-          name: "route1",
-          description: "description1",
-          polyline: "xxxxx",
-          length: 60,
-          elevationGain: 1000,
-          type: "bike"
-          userId: 2
-        },
-        2: {
-          id: 2,
-          name: "route2"
-          description: "description2",
-          polyline: "yyyyy",
-          length: 55,
-          elevationGain: 500,
-          type: "bike"
-          userId: 2
-        },
-        3: {
-          id: 3,
-          name: "route3"
-          description: "description3",
-          polyline: "zzzzz",
-          length: 25.2,
-          elevationGain: 350,
-          type: "bike"
-          userId: 1
-        }
-      
-      },
-      workouts: {
-          id: 1,
-            name: "workout1",
-            description: "description1",
-            polyline: "xxxxx",
-            length: 60,
-            duration: 3.5,
-            date: 01/01/01,
-            timeStarted: 10:00,
-            timeEnded: 12:30,
-            elevationGain: 1000,
-            type: "bike",
-            userId: 2,
-            routeId: 3
-        },
-          2: {
-            id: 2,
-            name: "route2"
-            description: "description2",
-            polyline: "xxxxx",
-            length: 55,
-            duration: 3.5,
-            date: 01/01/01,
-            timeStarted: 10:00,
-            timeEnded: 12:30,
-            elevationGain: 1000,
-            type: "bike",
-            userId: 2,
-            routeId: 1
-          },
-          3: {
-            id: 3,
-            name: "route3"
-            description: "description3",
-            polyline: "zzzzz",
-            length: 25.2,
-            duration: 3.5,
-            date: 01/01/01,
-            timeStarted: 10:00,
-            timeEnded: 12:30,
-            elevationGain: 1000,
-            type: "bike",
-            userId: 1,
-            routeId: 2
-          }
-      }
-  },
-  errors: {
-    login: ["Incorrect username or password"]
-  },
-  session: {
-    session: { currentUserId: 1}
-  }
-}
+   entities: {
+  users: {
+    1: {
+      id: 1,
+      username: "fitguy5",
+      workout_id: 2,
+       }...
+    },
+  workouts: {
+    1: {
+      id: 1,
+      type: "biking",
+      duration: 25 minutes,
+      miles: 16.5,
+      workout_date: Date,
+       }...
+    }
+  routes: {
+    1: {
+      id: 1,
+      start: [44.968046, -94.420307],
+      end: [33.755787, -116.359998]
+       }...
+    }
+  challenges: {
+    1: {
+      id: 1,
+      title: “Run up a hill”,
+      body: “Do it fast and tell friends”,
+      register_id: 11
+        }...
+    }
+  Comments: {
+    1: {
+      id: 1,
+      body: “You suck!”,
+      user_comment: 2,
+      workout_id: 2
+       }...
+    }
+  Session: { 
+      currentUserId: 22 }
+ }
