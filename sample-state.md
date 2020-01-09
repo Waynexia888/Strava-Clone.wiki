@@ -1,5 +1,5 @@
 {
-  entities: {
+  ```entities: {
     users: {
       1: {
         id: 1,
@@ -77,6 +77,6 @@
         login: ["Incorrect username or password"]
       },
       session: {
-          currentUserId: 1 }
+          currentUserId: 1``` }
    }
 }
