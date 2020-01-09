@@ -1,3 +1,4 @@
+### Component Hierarchy
 * `Root`
    * `App`
      * `NavBar`
