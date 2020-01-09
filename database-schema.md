@@ -12,9 +12,9 @@
 | `created_at`     | datetime      | not null                  |
 | `updated_at`     | datetime      | not null                  |
 
-* index on username, unique: true
-* index on email, unique: true
-* index on session_token, unique: true
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
 
 # `routes`
 
@@ -30,9 +30,9 @@
 | `created_at`     | datetime      | not null                       |
 | `updated_at`     | datetime      | not null                       |
 
-* index on [:name, :user_id], unique: true
-* belongs_to user
-* has_many locations
+* index on `[:name, :user_id], unique: true`
+* belongs_to `user`
+* has_many `locations`
 
 # `workouts`
 
@@ -50,8 +50,17 @@
 | `updated_at`     | datetime      | not null                       |
 
 * workout_type: represent biking or running or skiing
-* user_id: belongs_to user
-* route_id: belongs to routes
+* `user_id`: belongs_to `user`
+* `route_id`: belongs to `routes`
 * duration: represent the total time in minutes
+
+# `locations`
+| column name    | data Type     | details                   |
+| -------------  |:-------------:| --------:                 |
+| `latitude`           | integer       | not null      |
+| `longitude`       | integer        | not null |
+| `route_id`          | integer       | not null            |
+| `created_at`     | datetime      | not null                  |
+| `updated_at`     | datetime      | not null                  |
 
 ## ...more schema database will update later...
