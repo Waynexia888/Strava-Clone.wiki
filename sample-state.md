@@ -1,68 +1,99 @@
    {
-      entities: {
+  entities: {
+      users: {
+        1: {
+          id: 1,
+          username: "user1",
+        }
+        2: {
+          id: 2,
+          username: "user2",
+        }
+      },
       routes: {
         1: {
           id: 1,
-          route_map_data: [...],
-          userId: 11,
+          name: "route1",
+          description: "description1",
+          polyline: "xxxxx",
+          length: 60,
+          elevationGain: 1000,
+          type: "bike"
+          userId: 2
         },
         2: {
           id: 2,
-          route_map_data: [...],
-          userId: 25,
+          name: "route2"
+          description: "description2",
+          polyline: "yyyyy",
+          length: 55,
+          elevationGain: 500,
+          type: "bike"
+          userId: 2
         },
         3: {
           id: 3,
-          body: [...],
-          userId: 11,
+          name: "route3"
+          description: "description3",
+          polyline: "zzzzz",
+          length: 25.2,
+          elevationGain: 350,
+          type: "bike"
+          userId: 1
         }
-        },
-      users: {
-        11: {
-        id: 11,
-        username: "road_runner",
-        email: "roadrunner@gmail.com"
-        createdRouteIds: [1, 3],
-        },
-        25: {
-          id: 25,
-          username: "wile_e_coyote",
-          email: "wileecoyote@gmail.com"
-          createdRouteIds: [2],
-        }
-       }
-       workouts: {
-      1: {
-        id: 1,
-        userId: 11,
-        routeId: 2,
+      
       },
-      2: {
-        id: 2,
-        userId: 25,
-        routeId: 3,
+      workouts: {
+          id: 1,
+            name: "workout1",
+            description: "description1",
+            polyline: "xxxxx",
+            length: 60,
+            duration: 3.5,
+            date: 01/01/01,
+            timeStarted: 10:00,
+            timeEnded: 12:30,
+            elevationGain: 1000,
+            type: "bike",
+            userId: 2,
+            routeId: 3
+        },
+          2: {
+            id: 2,
+            name: "route2"
+            description: "description2",
+            polyline: "xxxxx",
+            length: 55,
+            duration: 3.5,
+            date: 01/01/01,
+            timeStarted: 10:00,
+            timeEnded: 12:30,
+            elevationGain: 1000,
+            type: "bike",
+            userId: 2,
+            routeId: 1
+          },
+          3: {
+            id: 3,
+            name: "route3"
+            description: "description3",
+            polyline: "zzzzz",
+            length: 25.2,
+            duration: 3.5,
+            date: 01/01/01,
+            timeStarted: 10:00,
+            timeEnded: 12:30,
+            elevationGain: 1000,
+            type: "bike",
+            userId: 1,
+            routeId: 2
+          }
       }
-
-    }
-    workoutStats: {
-      1: {
-        id: 1,
-        workoutId: 1,
-        description: "Central park loop. Cool temperature. Quick"
-      },
-      2: {
-        id: 2,
-        workoutId: 2,
-        description: "East river 10k. Windy. Slow"
-      }
-    }
-  },
-  ui: {
-    loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    routeForm: ["No routes added to map"],
+    login: ["Incorrect username or password"]
   },
-  session: { currentUserId: 25 }
+  session: {
+    session: { currentUserId: 1}
+  }
 }
