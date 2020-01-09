@@ -1,6 +1,6 @@
 # Database Schema
 
-# Users
+# `Users`
 
 | column name    | data Type     | details                   |
 | -------------  |:-------------:| --------:                 |
@@ -16,7 +16,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-# routes
+# `routes`
 
 | column name    | data Type     | details                        |
 | -------------  |:-------------:| ------------------------------:|
@@ -34,7 +34,7 @@
 * belongs_to user
 * has_many locations
 
-# workouts
+# `workouts`
 
 | column name    | data Type     | details                        |
 | -------------  |:-------------:| ------------------------------:|
